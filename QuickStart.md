@@ -81,12 +81,12 @@ The following table shows the setting of container value(s):
  <tbody>
   <tr>
    <td>LMS_BASE</td>
-   <td><br>&nbsp;&nbsp;set to the same value as /usrlocal<br>&nbsp;&nbsp;&nbsp;(used only for <b>lms-setup</b>)<br><br></td>
+   <td>set to the same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
   </tr>
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td><br>Required if a re-tagged version is being installed<br><br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-gallery:9.5.0 ewsdocker/debian-pull-gallery:latest</b>.<br><br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.<br><br></td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-gallery:9.5.0 ewsdocker/debian-pull-gallery:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
