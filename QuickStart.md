@@ -69,19 +69,26 @@ Assuming the values shown above, the following table shows the mapping of the <i
 </table>
 </ul>
 The following table shows the setting of container value(s):  
+
 <ul>
 <table border=1>
  <thead>
   <tr>
-   <th>Container Variable</th>
+   <th width=25%>Container Variable</th>
    <th>Suggested value</th>
   </tr>
  </thead>
  <tbody>
   <tr>
    <td>LMS_BASE</td>
-   <td>set to same value as /usrlocal<br>&nbsp;&nbsp;(used only for <b>lms-setup</b>)</td>
+   <td><br>&nbsp;&nbsp;set to the same value as /usrlocal<br>&nbsp;&nbsp;&nbsp;(used only for <b>lms-setup</b>)<br><br></td>
   </tr>
+
+  <tr>
+   <td>LMSBUILD_VERSION</td>
+   <td><br>Required if a re-tagged version is being installed<br><br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-gallery:9.5.0 ewsdocker/debian-pull-gallery:latest</b>.<br><br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.<br><br></td>
+  </tr>
+
  </tbody>
 </table>
 </ul>  
