@@ -1,7 +1,7 @@
 ### Docker Tags
 ____
 
-The following table shows the relationship between the **Docker Tag**, **Git Branch** name,  **Git Version**, **Eclipse IDE** version and **debian-openjre** version:  
+The following table shows the relationship between the **Docker Tag**, **Git Version** and **ripme Version**:  
 
 <ul>
 <table border=1>
