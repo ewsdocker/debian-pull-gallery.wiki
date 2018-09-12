@@ -1,6 +1,6 @@
-### ewsdocker/debian-pull-gallery:9.5.0
+### ewsdocker/debian-pull-gallery:9.5.2
 
-**[RipMeApp/ripme](https://github.com/RipMeApp/ripme) in a Debian 9.5 Docker image.**  
+**[RipMeApp/ripme](https://github.com/RipMeApp/ripme) in a Debian 9 Docker image.**  
 
 ____  
 
@@ -28,19 +28,42 @@ ____
     <tr>
       <th>Docker Tag</th>
       <th>Git Version</th>
+      <th>debian-openjre Version</th>
       <th>RipMeApp Version</th>
     </tr>
   </thead>
   <tbody>
     <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
     <tr>
+      <th>latest</th>
+      <th>9.5.2</th>
+      <th>8-jre-9.5.5</th>
+      <th>1.7.64</th>
+    </tr>
+    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr>
       <th>edge</th>
+      <th>9.5.3</th>
+      <th>8-jre-9.5.5</th>
+      <th>1.7.64</th>
+    </tr>
+    <tr>
+      <th>9.5.2</th>
+      <th>9.5.2</th>
+      <th>8-jre-9.5.5</th>
+      <th>1.7.64</th>
+    </tr>
+    <tr><th colspan=3>&nbsp;&nbsp;</th></tr>
+    <tr>
       <th>9.5.1</th>
+      <th>9.5.1</th>
+      <th>8-jre-9.5.4</th>
       <th>1.7.63</th>
     </tr>
     <tr>
       <th>9.5.0</th>
       <th>9.5.0</th>
+      <th>8-jre-9.5.2</th>
       <th>1.7.63</th>
     </tr>
     <tr><th colspan=3>&nbsp;</th></tr>
