@@ -4,7 +4,7 @@
 
 ____  
 
-<table>
+<table border=1>
   <tr>
     <th colspan="3">NOTE</th>
   </tr>

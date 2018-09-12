@@ -52,6 +52,7 @@ The following table shows the relationship between the **Docker Tag**, **Git Ver
 </table>  
 </ul>  
 
+
 ____  
 [Command Line Interface&nbsp;&nbsp;<==&nbsp;&nbsp;BACK](https://github.com/ewsdocker/debian-pull-gallery/wiki/CommandLineInterface)&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;[NEXT&nbsp;&nbsp;==>  Home](https://github.com/ewsdocker/debian-pull-gallery/wiki)  
 
