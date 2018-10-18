@@ -1,4 +1,4 @@
-### Quick Start
+### Quick Start ewsdocker/debian-pull-gallery:9.5.3
 
 The information on this page has been designed to get the **ewsdocker/debian-pull-gallery** container built as quickly as possible.  
 
@@ -25,16 +25,16 @@ ____
 
 ____  
 
-**ewsdocker/debian-pull-gallery:9.5.2**  
+**ewsdocker/debian-pull-gallery:9.5.3**  
   
     docker run --rm \
                -v ${HOME}/bin:/userbin \
                -v ${HOME}/.local:/usrlocal \
                -e LMS_BASE="${HOME}/.local" \
                -v ${HOME}/.config/docker:/conf \
-               -v ${HOME}/.config/docker/debian-pull-gallery-9.5.2:/root \
-               --name=debian-pull-gallery-9.5.2 \
-           ewsdocker/debian-pull-gallery:9.5.2 lms-setup  
+               -v ${HOME}/.config/docker/debian-pull-gallery-9.5.3:/root \
+               --name=debian-pull-gallery-9.5.3 \
+           ewsdocker/debian-pull-gallery:9.5.3 lms-setup  
 
 ____  
   
@@ -63,7 +63,7 @@ Assuming the values shown above, the following table shows the mapping of the <i
   </tr>
   <tr>
    <td>/root<br>&nbsp;</td>
-   <td>~/.config/docker/debian-pull-gallery-9.5.2 or<br>
+   <td>~/.config/docker/debian-pull-gallery-9.5.3 or<br>
        ~/.config/docker/debian-pull-gallery-latest
   </tr>
  </tbody>
@@ -87,7 +87,7 @@ The following table shows the setting of container value(s):
 
   <tr>
    <td>LMSBUILD_VERSION</td>
-   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-gallery:9.5.2 ewsdocker/debian-pull-gallery:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
+   <td>Required if a re-tagged version is being installed<br><b><u>For Example</u>:</b><br>&nbsp;&nbsp;<b>docker tag ewsdocker/debian-pull-gallery:9.5.3 ewsdocker/debian-pull-gallery:latest</b>.<br>Set to the value of the new <b>docker tag</b><br>&nbsp;&nbsp;e.g. - <b>-e LMSBUILD_VERSION=latest</b>.</td>
   </tr>
 
  </tbody>
@@ -121,7 +121,7 @@ ____
            ewsdocker/debian-pull-gallery:latest  
 
 ____  
-**ewsdocker/debian-pull-gallery:9.5.2**
+**ewsdocker/debian-pull-gallery:9.5.3**
   
     docker run -v /etc/localtime:/etc/localtime:ro \
                -e DISPLAY=unix${DISPLAY} \
@@ -129,9 +129,9 @@ ____
                -v ${HOME}/.Xauthority:${HOME}/.Xauthority \
                -v ${HOME}/Pictures:/data \
                -v ${HOME}/Pictures/url-lists:/batch \
-               -v ${HOME}/.config/docker/debian-pull-gallery-9.5.2:/root \
-               --name=debian-pull-gallery-9.5.2 \
-           ewsdocker/debian-pull-gallery:9.5.2  
+               -v ${HOME}/.config/docker/debian-pull-gallery-9.5.3:/root \
+               --name=debian-pull-gallery-9.5.3 \
+           ewsdocker/debian-pull-gallery:9.5.3  
 
 ____  
 <a name="mapping"></a>  
