@@ -1,4 +1,4 @@
-### ewsdocker/debian-pull-gallery:9.5.3
+### ewsdocker/debian-pull-gallery:9.5.5
 
 **[RipMeApp/ripme](https://github.com/RipMeApp/ripme) in a Debian 9 Docker image.**  
 
@@ -36,41 +36,22 @@ ____
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>9.5.3</th>
-      <th>8-jre-9.5.5</th>
-      <th>1.7.68</th>
+      <th>9.5.5</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
+    </tr>
+    <tr>
+      <th>9.5.5</th>
+      <th>9.5.5</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>edge</th>
-      <th>9.5.4</th>
-      <th>8-jre-9.5.7</th>
-      <th>1.7.68</th>
-    </tr>
-    <tr>
-      <th>9.5.3</th>
-      <th>9.5.3</th>
-      <th>8-jre-9.5.57</th>
-      <th>1.7.68</th>
-    </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
-    <tr>
-      <th>9.5.2</th>
-      <th>9.5.2</th>
-      <th>8-jre-9.5.4</th>
-      <th>1.7.64</th>
-    </tr>
-    <tr>
-      <th>9.5.1</th>
-      <th>9.5.1</th>
-      <th>8-jre-9.5.4</th>
-      <th>1.7.63</th>
-    </tr>
-    <tr>
-      <th>9.5.0</th>
-      <th>9.5.0</th>
-      <th>8-jre-9.5.2</th>
-      <th>1.7.63</th>
+      <th>9.5.6</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
     </tr>
     <tr><th colspan=4>&nbsp;</th></tr>
   </tbody>

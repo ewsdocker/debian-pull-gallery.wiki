@@ -7,34 +7,52 @@ The following table shows the relationship between the **Docker Tag**, **Git Ver
 <table border=1>
   <thead>
     <tr>
-      <th>Docker Tag</th>
-      <th>Git Version</th>
-      <th>debian-openjre Version</th>
-      <th>RipMeApp Version</th>
+      <th>&nbsp;Docker Tag&nbsp;</th>
+      <th>&nbsp;Git Version&nbsp;</th>
+      <th>&nbsp;debian-openjre&nbsp;</th>
+      <th>&nbsp;RipMeApp&nbsp;</th>
     </tr>
   </thead>
   <tbody>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>9.5.2</th>
-      <th>8-jre-9.5.5</th>
-      <th>1.7.64</th>
+      <th>9.5.5</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
+    </tr>
+    <tr>
+      <th>9.5.5</th>
+      <th>9.5.5</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>edge</th>
+      <th>9.5.6</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
+    </tr>
+    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th>9.5.4</th>
+      <th>9.5.4</th>
+      <th>9.5.8-jre-8</th>
+      <th>1.7.68</th>
+    </tr>
+    <tr>
       <th>9.5.3</th>
-      <th>8-jre-9.5.5</th>
-      <th>1.7.64</th>
+      <th>9.5.3</th>
+      <th>8-jre-9.5.57</th>
+      <th>1.7.68</th>
     </tr>
     <tr>
       <th>9.5.2</th>
       <th>9.5.2</th>
-      <th>8-jre-9.5.5</th>
+      <th>8-jre-9.5.4</th>
       <th>1.7.64</th>
     </tr>
-    <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>9.5.1</th>
       <th>9.5.1</th>
