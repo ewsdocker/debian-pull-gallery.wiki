@@ -17,15 +17,16 @@ The following table shows the relationship between the **Docker Tag**, **Git Ver
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
       <th>latest</th>
-      <th>9.5.5</th>
-      <th>9.5.9-jre-8</th>
-      <th>1.7.69</th>
+      <th>9.6.0</th>
+      <th>9.6.0-jre-8</th>
+      <th>1.7.76</th>
     </tr>
     <tr>
-      <th>9.5.5</th>
-      <th>9.5.5</th>
-      <th>9.5.9-jre-8</th>
-      <th>1.7.69</th>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>9.6.0-jre-8</th>
+      <th>1.7.76</th>
+    </tr>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
     <tr>
@@ -35,6 +36,18 @@ The following table shows the relationship between the **Docker Tag**, **Git Ver
       <th>1.7.69</th>
     </tr>
     <tr><th colspan=4>&nbsp;&nbsp;</th></tr>
+    <tr>
+      <th>9.6.0</th>
+      <th>9.6.0</th>
+      <th>9.6.0-jre-8</th>
+      <th>1.7.76</th>
+    </tr>
+    <tr>
+      <th>9.5.5</th>
+      <th>9.5.5</th>
+      <th>9.5.9-jre-8</th>
+      <th>1.7.69</th>
+    </tr>
     <tr>
       <th>9.5.4</th>
       <th>9.5.4</th>
